@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+padding-left: 8%;
+padding-right: 8%;
+    min-height: 100vh;
+
+  background: linear-gradient(
+    90deg,
+    #dccdb7,
+    #c8d3c7
+);
+     font-family:
+    "IBM Plex Sans JP",
+    sans-serif;
+
+    color: #333333;
+}
+
+a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.work-item a:hover {
+    color: #ffffff;
+    transition: color 0.2s ease;
+    
+}
+.pdf-link:hover,
+.back-link:hover {
+    color: #ffffff;
+    transition: color 0.2s ease;
+}
+
+.work-item a {
+    font-size: 20px;
+    font-weight: 500;
+    color: #303030;
+    letter-spacing: 0.04em;
+}
+.work-item p {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 8px;
+    letter-spacing: 0.03em;
+}
+.works {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 60px;
+}
+
+.work-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-bottom: 1px solid rgba(70, 70, 70, 0.18);
+}
+h1 {
+    font-size: 50px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    color: #292929;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(70, 70, 70, 0.3);
+}
+.description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #555555;
+    margin-top: 25px;
+    margin-bottom: 35px;
+    max-width: 700px;
+}
+.pdf-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: 1px solid #333333;
+}
+.date {
+    font-size: 14px;
+    color: #777777;
+}
+
+.author {
+    font-size: 16px;
+    margin-top: 5px;
+}
+.back-link {
+    display: inline-block;
+    margin-top: 50px;
+    color: #777777;
+    font-size: 14px;
+}
+ 
+
+h1 img {
+    width: 128px;
+    height: auto;
+    vertical-align: middle;
+    margin-left: 20px;
+    animation: rabbitMove 3s ease-in-out infinite alternate;
+}
+
+@keyframes rabbitMove {
+    from {
+        transform: translateX(-20px);
+    }
+
+    to {
+        transform: translateX(20px);
+    }
+}
